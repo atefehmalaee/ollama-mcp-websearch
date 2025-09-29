@@ -1,0 +1,6 @@
+ollama
+openai
+duckduckgo-search
+mcp
+python-dotenv
+
